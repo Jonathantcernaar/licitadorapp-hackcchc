@@ -59,12 +59,6 @@ mandantes que quieren publicar **licitaciones privadas** e invitar a oferentes.
 > ✍️ COMPLETAR: reemplaza cada imagen por una captura real tomada **con los datos de ejemplo** (nunca con datos de clientes).
 > Sugerencia: guárdalas en `docs/capturas/` y cambia la URL de cada imagen.
 
-| Oportunidades con afinidad | Carpeta de oferta |
-|---|---|
-| ![Oportunidades (placeholder)](https://placehold.co/800x500/eef2ff/002a84/png?text=Captura%3A+Oportunidades) | ![Carpeta de oferta (placeholder)](https://placehold.co/800x500/eef2ff/002a84/png?text=Captura%3A+Carpeta+de+oferta) |
-| **Propuesta comercial y enlace al cliente** | **Agente de WhatsApp** |
-| ![Propuesta comercial (placeholder)](https://placehold.co/800x500/eef2ff/002a84/png?text=Captura%3A+Propuesta+comercial) | ![WhatsApp (placeholder)](https://placehold.co/800x500/eef2ff/002a84/png?text=Captura%3A+Agente+WhatsApp) |
-
 ## Equipo
 
 | Integrante | Rol en el proyecto | Contacto |
