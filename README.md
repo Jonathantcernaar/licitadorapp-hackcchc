@@ -4,10 +4,10 @@
 
 ### Tu equipo comercial para ganarle licitaciones al Estado, desde WhatsApp.
 
-**Encuentra las licitaciones que calzan con tu constructora, decide en minutos si vas o no, arma la oferta y la
+**Encuentra las licitaciones que calzan con tu empresa, decide en minutos si vas o no, arma la oferta y la
 propuesta con IA, y opera todo el equipo desde WhatsApp. Una persona aprueba cada paso que importa.**
 
-Hack CChC 2026 · Cámara Chilena de la Construcción · Track: ✍️ COMPLETAR: nombre exacto del track
+Hack CChC 2026 · Cámara Chilena de la Construcción · Track: Track 1 - Agentes para el desarrollo de proyectos
 
 </div>
 
@@ -27,7 +27,7 @@ Hack CChC 2026 · Cámara Chilena de la Construcción · Track: ✍️ COMPLETAR
 ## El problema
 
 ChileCompra publica **más de 8.000 licitaciones al mes** (8.142 en agosto de 2026, según los datos abiertos oficiales) y
-en un día cualquiera hay **más de 4.600 abiertas** al mismo tiempo. Para una constructora mediana o una pyme
+en un día cualquiera hay **más de 4.600 abiertas** al mismo tiempo. Para una empresa mediana o una pyme
 contratista, venderle al Estado hoy significa:
 
 - 🔎 **Revisar a mano** Mercado Público o boletines por correo, y perder oportunidades que sí le servían.
@@ -36,13 +36,13 @@ contratista, venderle al Estado hoy significa:
   contrarreloj y con riesgo de quedar **inadmisible** por un documento vencido.
 - 💬 **Coordinar todo por WhatsApp**, sin registro de quién decidió qué ni de qué versión se envió.
 
-**¿Para quién es?** Constructoras, contratistas de obras menores y empresas de servicios a la construcción que venden o
-quieren vender al sector público: municipalidades, servicios de salud, MOP, gobiernos regionales. También para
+**¿Para quién es?** Constructoras, inmobiliarias, contratistas de obras menores y empresas de servicios a la construcción que venden o
+quieren vender al sector público: Estado, municipalidades, servicios de salud, MOP, gobiernos regionales. También para
 mandantes que quieren publicar **licitaciones privadas** e invitar a oferentes.
 
 ## La solución
 
-**Licitador.app convierte el flujo de licitaciones de ChileCompra en un pipeline comercial.**
+**Licitador.app convierte el flujo de licitaciones de Mercado Público en un pipeline comercial.**
 
 | | Qué hace | Por qué importa |
 |---|---|---|
@@ -50,9 +50,9 @@ mandantes que quieren publicar **licitaciones privadas** e invitar a oferentes.
 | 📍 **Búsqueda por ubicación real** | Filtros por región, provincia y comuna con el catálogo oficial (16 regiones, 56 provincias, 346 comunas). | «Pavimentación en la Región de Valparaíso» en un clic. |
 | 🧭 **Pipeline comercial** | Nueva → Interesa → Preparando oferta → Postulada → Ganada / Perdida, con responsable, tareas y radar de cierres. | Todo el equipo ve lo mismo. Nada se cae por un plazo. |
 | 📁 **Carpeta de oferta inteligente** | Requisitos, criterios, fechas y riesgos citando las bases. Viabilidad Go/No-Go, validación de documentos, del presupuesto y auditoría de inadmisibilidad. | Llegas al cierre sabiendo que la oferta es admisible. |
-| ✍️ **Propuesta comercial en 3 fases** | Borrador con IA, validación interna o del cliente por enlace, y pieza final (PPT y página web) con el texto aprobado verificado. | Una propuesta profesional en minutos, sin inventar cifras. |
+| ✍️ **Propuesta comercial en 3 fases** | Para los oferentes borrador con IA, validación interna por enlace, y pieza final (Documento y página web) con el texto aprobado verificado. | Una propuesta profesional en minutos, sin inventar cifras. |
 | 💬 **Agente de WhatsApp** | Consulta, mueve etapas, asigna responsables, recibe documentos y notas de voz. Siempre pide un «sí» antes de escribir. | El equipo en terreno opera desde el teléfono que ya usa. |
-| 🏛️ **Licitaciones privadas** | Un mandante publica, invita, recibe ofertas y adjudica, sin ChileCompra. | El mismo sistema sirve a quien compra y a quien vende. |
+| 🏛️ **Licitaciones privadas** | Un mandante publica, invita, recibe ofertas y adjudica, sin ChileCompra ni gestionar correos independientes. | El mismo sistema sirve a quien compra y a quien vende. |
 | 🤖 **Conexión con Claude (MCP)** | Los mismos datos y acciones desde Claude Desktop o Claude Code. | Análisis avanzados sin exportar planillas. |
 
 ## Capturas
@@ -70,19 +70,21 @@ mandantes que quieren publicar **licitaciones privadas** e invitar a oferentes.
 
 | Integrante | Rol en el proyecto | Contacto |
 |---|---|---|
-| ✍️ COMPLETAR: nombre | ✍️ COMPLETAR: rol (p. ej. producto, desarrollo, negocio) | ✍️ COMPLETAR: LinkedIn o correo |
-| ✍️ COMPLETAR: nombre | ✍️ COMPLETAR: rol | ✍️ COMPLETAR: LinkedIn o correo |
-| ✍️ COMPLETAR: nombre | ✍️ COMPLETAR: rol | ✍️ COMPLETAR: LinkedIn o correo |
+| Jonathant Cerna | Desarrollo, Jefe de proyecto | jonathant.c@cebra.com |
+| Jairo Andrade | Desarrollo| jairo.a@cebra.com |
+| Nicolás Martínez | QA, investigador y validador de producto | nicolas.m@cebra.com|
+| Benjamín Lara | QA, investigador y validador de producto | benjamin.l@cebra.com|
+|Catalina Olivares | Estrategia y lifecycle | catalina.o@cebra.com|
 
-**Empresa u organización detrás del proyecto:** ✍️ COMPLETAR
+**Empresa u organización detrás del proyecto:** Team Cebra
 
-**Track de la Hack CChC 2026:** ✍️ COMPLETAR: nombre del track y, en una frase, por qué el proyecto encaja en él.
+**Track de la Hack CChC 2026:** Track 1 Desarrollo del proyecto. Ahorra tiempo invertido en la revisión de viabilidad de una postulación o de la administración de una licitación privada a través de WhatsApp.
 
 ---
 
 ## 🚀 Pruébalo en 5 minutos (con datos ficticios)
 
-No necesitas claves de ChileCompra, de IA ni de WhatsApp. La demo usa **solo datos inventados**: una constructora
+No necesitas claves de ChileCompra ni Mercado Publico, de IA ni de WhatsApp. La demo usa **solo datos inventados**: una constructora
 ficticia, organismos ficticios y licitaciones ficticias (códigos `999x-…`).
 
 **Requisitos:** PHP 8.2 con `pdo_mysql`, `mbstring`, `zip` y `curl`; MariaDB 10.4+ o MySQL 8 (XAMPP sirve); Node 18+ solo
@@ -109,7 +111,7 @@ Abre <http://127.0.0.1:8080/login.php> y entra con:
 
 **Recorrido sugerido (3 minutos):**
 
-1. **Oportunidades**: las obras que calzan con el perfil de la constructora, con su puntaje de afinidad y la evidencia de
+1. **Oportunidades**: las obras que calzan con el perfil del oferente, con su puntaje de afinidad y la evidencia de
    por qué aparecen. El «Servicio de aseo» (fuera del rubro) no se cuela y quedó descartado en Seguimiento.
 2. **Seguimiento**: el pipeline con casos en *Interesa*, *Preparando oferta* y *Perdida*, con responsables y tareas.
 3. **Caso demo de pavimentación**: abre `panel/oferta.php?codigo=9991-12-LE26` («Mejoramiento y pavimentación de calle
@@ -124,7 +126,7 @@ Abre <http://127.0.0.1:8080/login.php> y entra con:
 
 **Datos de ejemplo incluidos** (`licitapp/bin/sembrar_demo_jurado.php`):
 
-- 2 cuentas: *Constructora Quillay Andino SpA (ficticia)*, ofertante, y *Municipalidad Ficticia de Valle Verde*, demandante.
+- 2 cuentas: *Constructora Quillay Andino SpA (ficticia)*, ofertante, y *Municipalidad Ficticia de Valle Verde*, mandante.
 - 3 usuarios demo (arriba).
 - 7 licitaciones inventadas de 3 organismos inventados, entre ellas la demo de pavimentación **9991-12-LE26**.
 - Carpeta de oferta completa del caso demo, pipeline en 4 etapas, 3 tareas, contexto de empresa ficticio y un borrador de
@@ -201,7 +203,7 @@ El detalle completo (flujos, variables, operación, escalabilidad) está en [REA
   El «sí», el «no» y el «reintentar» los procesa código determinista, no el modelo de lenguaje.
 - 👤 **Roles.** Solo un administrador de la cuenta puede pedir acciones que escriben; un miembro solo consulta.
 - 🔢 **Sin cifras inventadas.** La IA solo redacta; el sistema rechaza cualquier cifra que no esté en los datos.
-- ✅ **Validación con huella.** La propuesta pasa por validación (interna o del cliente, con su nombre) y la pieza final
+- ✅ **Validación con huella.** La propuesta pasa por validación (interna, con su nombre) y la pieza final
   solo se produce si el texto es idéntico al validado (SHA-256).
 - 🏛️ **La oferta la presenta siempre una persona en Mercado Público.** El sistema nunca envía nada al organismo.
 - 📜 **Todo queda registrado** en la bitácora de la cuenta, con deshacer desde el panel.
@@ -212,7 +214,7 @@ El detalle completo (flujos, variables, operación, escalabilidad) está en [REA
 |---|---|
 | **Próximos 3 meses** | Servidor con dominio fijo, API oficial de WhatsApp Business, piloto con ✍️ COMPLETAR: N constructoras socias de la CChC, medición del tiempo ahorrado por oferta |
 | **6 meses** | Marca propia por cuenta, lectura automática de bases (PDF) para llenar la carpeta, alertas por rubro de la construcción, integración con planillas de costos (APU) |
-| **12 meses** | Recomendación de precio con historial de adjudicaciones, panel para gremios y mandantes privados, ✍️ COMPLETAR: modelo de negocio y precio |
+| **12 meses** | Recomendación de precio con historial de adjudicaciones, panel para gremios y mandantes privados|
 
 ---
 
