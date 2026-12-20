@@ -15,12 +15,11 @@ Hack CChC 2026 · Cámara Chilena de la Construcción · Track: Track 1 - Agente
 
 ## ▶ Video demo
 
-> ### ▶ Video demo: 
+> ### ▶ [Ver el video demo de Licitador.app en YouTube](https://www.youtube.com/watch?v=kfOce1zV_xE)
 >
-> [https://www.youtube.com/watch?v=kfOce1zV_xE)
+> [![Video demo de Licitador.app: agente de IA por WhatsApp para licitaciones públicas en Chile](https://img.youtube.com/vi/kfOce1zV_xE/maxresdefault.jpg)](https://www.youtube.com/watch?v=kfOce1zV_xE)
 >
-> *✍️ COMPLETAR: reemplaza la miniatura por una captura del video y el `(#-video-demo)` por el enlace real.
-> Duración sugerida: 3 minutos.*
+> *Haz clic en la imagen para ver el video con voz en YouTube.*
 
 ---
 
