@@ -15,9 +15,9 @@ Hack CChC 2026 · Cámara Chilena de la Construcción · Track: Track 1 - Agente
 
 ## ▶ Video demo
 
-> ### ▶ Video demo: ✍️ COMPLETAR: pega aquí el enlace de YouTube o Loom
+> ### ▶ Video demo: 
 >
-> [![Video demo de Licitador.app (miniatura de ejemplo: reemplazar)](https://placehold.co/1280x720/002a84/ffffff/png?text=%E2%96%B6+Video+demo+%C2%B7+Licitador.app)](#-video-demo)
+> [https://www.youtube.com/watch?v=kfOce1zV_xE)
 >
 > *✍️ COMPLETAR: reemplaza la miniatura por una captura del video y el `(#-video-demo)` por el enlace real.
 > Duración sugerida: 3 minutos.*
